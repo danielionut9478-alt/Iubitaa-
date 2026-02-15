@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>Pentru tine ❤️</title>
+<style>
+body {
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:Arial, sans-serif;
+  background: linear-gradient(135deg,#ff4e8a,#6a5cff);
+  color:white;
+  text-align:center;
+}
+.card {
+  background:rgba(255,255,255,0.1);
+  padding:40px;
+  border-radius:20px;
+  backdrop-filter:blur(10px);
+  box-shadow:0 10px 40px rgba(0,0,0,0.3);
+}
+button {
+  margin:10px;
+  padding:15px 25px;
+  border:none;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+}
+.yes {background:#ff3d6e;color:white;}
+.no {background:#222;color:white;}
+</style>
+</head>
+
+<body>
+<div class="card">
+<h1>Vrei să fii Valentine-ul meu? ❤️</h1>
+<p>Promit să aduc flori, îmbrățișări și mâncare bună 😌</p>
+
+<button class="yes" onclick="yes()">Da 💕</button>
+<button class="no" onclick="no()">Nu</button>
+
+<p id="msg"></p>
+</div>
+
+<script>
+function yes(){
+ document.getElementById("msg").innerHTML =
+ "Știam eu 😎 Abia aștept!";
+}
+
+function no(){
+ document.getElementById("msg").innerHTML =
+ "Mai gândește-te... butonul 'Da' e mai frumos 😄";
+}
+</script>
+</body>
+</html>
